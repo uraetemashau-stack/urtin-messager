@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">URTIN</string>
+
+    <!-- Inscription -->
+    <string name="register_title">Bienvenue sur URTIN</string>
+    <string name="register_subtitle">Créez votre compte pour discuter en temps réel</string>
+    <string name="register_photo_hint">Choisir une photo de profil</string>
+    <string name="register_last_name">Nom</string>
+    <string name="register_first_name">Prénom</string>
+    <string name="register_urtin_number">Numéro URTIN</string>
+    <string name="register_urtin_number_hint">Ex : URTIN001 ou 0991234567</string>
+    <string name="register_button">S\'enregistrer</string>
+    <string name="register_error_required">Veuillez remplir le nom, le prénom et le numéro URTIN.</string>
+    <string name="register_error_number">Le numéro URTIN doit contenir au moins 3 caractères (lettres ou chiffres).</string>
+    <string name="register_saving">Enregistrement en cours…</string>
+    <string name="register_notice_once">Une fois enregistré, vous resterez connecté automatiquement.</string>
+
+    <!-- Navigation -->
+    <string name="tab_everyone">Tout le monde</string>
+    <string name="tab_private">Discussion privé</string>
+    <string name="tab_groups">Groupes</string>
+    <string name="tab_about">À propos</string>
+
+    <!-- Tout le monde -->
+    <string name="everyone_search_hint">Rechercher nom ou numéro URTIN…</string>
+    <string name="everyone_empty_title">Aucun autre utilisateur inscrit</string>
+    <string name="everyone_empty_subtitle">Dès qu\'un autre téléphone s\'enregistre sur URTIN, il apparaîtra ici en temps réel.</string>
+    <string name="status_online">En ligne</string>
+    <string name="status_offline">Hors ligne</string>
+    <string name="badge_you">Vous</string>
+
+    <!-- Discussion privé -->
+    <string name="private_empty_title">Aucune discussion privée</string>
+    <string name="private_empty_subtitle">Cliquez sur un utilisateur dans « Tout le monde » ou utilisez le bouton « Ajouter contact » ci-dessous.</string>
+    <string name="add_contact_button">Ajouter contact</string>
+    <string name="add_contact_title">Ajouter un contact</string>
+    <string name="add_contact_name">Nom du contact</string>
+    <string name="add_contact_urtin_number">Numéro URTIN</string>
+    <string name="add_contact_submit">Ajouter</string>
+    <string name="add_contact_valid">Ce numéro est URTIN</string>
+    <string name="add_contact_invalid">Ce numéro n\'est pas URTIN</string>
+    <string name="add_contact_checking">Vérification en temps réel…</string>
+    <string name="add_contact_hint">Tapez le numéro URTIN pour vérifier s\'il existe dans l\'application.</string>
+    <string name="add_contact_self">C\'est votre propre numéro URTIN.</string>
+
+    <!-- Groupes -->
+    <string name="groups_create_button">Créer un groupe</string>
+    <string name="groups_empty_title">Aucun groupe créé</string>
+    <string name="groups_empty_subtitle">Créez un groupe sécurisé par un code privé pour discuter à plusieurs.</string>
+    <string name="create_group_title">Créer un groupe</string>
+    <string name="create_group_photo_hint">Choisir la photo du groupe</string>
+    <string name="create_group_name">Nom du groupe</string>
+    <string name="create_group_code">Code privé du groupe</string>
+    <string name="create_group_code_hint">Obligatoire pour entrer dans le groupe</string>
+    <string name="create_group_contacts_label">Sélectionner les contacts</string>
+    <string name="create_group_no_contacts">Aucun autre utilisateur URTIN pour le moment. Vous pouvez créer le groupe et ajouter des membres plus tard.</string>
+    <string name="create_group_submit">Créer le groupe</string>
+    <string name="group_code_dialog_title">Code privé du groupe</string>
+    <string name="group_code_dialog_message">Entrez le code privé pour accéder au groupe « %1$s ».</string>
+    <string name="group_code_dialog_hint">Code privé</string>
+    <string name="group_code_dialog_enter">Entrer</string>
+    <string name="group_code_wrong">Code privé incorrect. Accès refusé.</string>
+    <string name="group_members_title">Membres du groupe</string>
+    <string name="group_admin_badge">Admin</string>
+    <string name="group_add_member">Ajouter un membre</string>
+    <string name="group_remove_member">Enlever</string>
+    <string name="group_locked_badge">Code requis</string>
+    <string name="group_member_badge">Membre</string>
+
+    <!-- Discussion -->
+    <string name="chat_input_placeholder">Écris un message</string>
+    <string name="chat_voice_recording">Enregistrement… %1$s</string>
+    <string name="chat_voice_message">Message vocal</string>
+    <string name="chat_send_cd">Envoyer le message</string>
+    <string name="chat_emoji_cd">Choisir un emoji</string>
+    <string name="chat_mic_cd">Enregistrer un message vocal</string>
+    <string name="chat_cancel_voice_cd">Annuler l\'enregistrement</string>
+    <string name="chat_stop_send_voice_cd">Envoyer le message vocal</string>
+    <string name="chat_back_cd">Retour</string>
+    <string name="chat_empty">Envoyez le premier message pour démarrer la discussion.</string>
+
+    <!-- Créateurs / À propos -->
+    <string name="creators_heading">Créé par :</string>
+    <string name="creator_1">Mashau Kayau Jean</string>
+    <string name="creator_2">Kamwenyi Tshifunga Philémon</string>
+    <string name="creator_3">Mbay Kazad Martin</string>
+    <string name="about_title">À propos d\'URTIN</string>
+    <string name="about_profile_title">Mon profil URTIN</string>
+    <string name="about_services_title">Services connectés</string>
+    <string name="about_enable_notifications">Activer les notifications</string>
+    <string name="about_notifications_enabled">Notifications activées</string>
+    <string name="about_copy_number">Copier mon numéro</string>
+    <string name="about_number_copied">Numéro URTIN copié</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_close">Fermer</string>
+    <string name="action_retry">Réessayer</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Firebase configuration (exact keys provided for urtin-messager-2026) -->
+    <string name="urtin_firebase_api_key" translatable="false">AIzaSyBAo7M2ynkaPhAKaNBwlaqibrLRm60yDjo</string>
+    <string name="urtin_firebase_auth_domain" translatable="false">urtin-messager-2026.firebaseapp.com</string>
+    <string name="urtin_firebase_project_id" translatable="false">urtin-messager-2026</string>
+    <string name="urtin_firebase_storage_bucket" translatable="false">urtin-messager-2026.firebasestorage.app</string>
+    <string name="urtin_firebase_messaging_sender_id" translatable="false">1014830191668</string>
+    <string name="urtin_firebase_app_id" translatable="false">1:1014830191668:web:35a6f7f5c506abdc44a661</string>
+    <string name="urtin_firebase_measurement_id" translatable="false">G-P6JCE2QRRP</string>
+
+    <!-- OneSignal configuration (exact App ID provided) -->
+    <string name="urtin_onesignal_app_id" translatable="false">7a915e2e-a0b8-4a1c-b332-56de01e1fac1</string>
+</resources>

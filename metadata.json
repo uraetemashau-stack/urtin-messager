@@ -1,0 +1,6 @@
+{
+  "name": "URTIN",
+  "description": "Application de messagerie en temps réel URTIN avec discussions privées, groupes sécurisés par code privé et notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
